@@ -1,0 +1,5 @@
+# 公開しないもの（社内向け資料・Mac専用ファイル）
+presentation/
+*.pptx
+.DS_Store
+_preview.html

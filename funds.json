@@ -1,0 +1,69 @@
+{
+  "_説明": "categories がトップ画面のボタン。funds は候補（純資産総額の大きい順に最大5本を表示）。isin と code（協会コード）は投信総合検索ライブラリー（toushin-lib.fwg.ne.jp）で調べられます。idx は indices のキー。",
+  "fx": { "name": "ドル円", "ticker": "JPY=X" },
+  "indices": {
+    "sp500":   { "name": "S&P 500",           "ticker": "^GSPC",   "market": "us", "usd": true },
+    "crsp":    { "name": "全米株式（VTI）",     "ticker": "VTI",     "market": "us", "usd": true },
+    "ndx":     { "name": "NASDAQ 100",        "ticker": "^NDX",    "market": "us", "usd": true },
+    "acwi":    { "name": "全世界株式（ACWI）",  "ticker": "ACWI",    "market": "us", "usd": true },
+    "kokusai": { "name": "MSCIコクサイ（TOK）", "ticker": "TOK",     "market": "us", "usd": true },
+    "fang":    { "name": "NYSE FANG+",        "ticker": "^NYFANG", "market": "us", "usd": true },
+    "sox":     { "name": "SOX指数",            "ticker": "^SOX",    "market": "us", "usd": true },
+    "gold":    { "name": "金先物（USD）",       "ticker": "GC=F",    "market": "us", "usd": true },
+    "n225":    { "name": "日経平均",            "ticker": "^N225",   "market": "jp", "usd": false },
+    "topix":   { "name": "TOPIX（1306）",      "ticker": "1306.T",  "market": "jp", "usd": false }
+  },
+  "jpFutures": { "name": "日経225先物（CME円建て）", "ticker": "NIY=F" },
+  "categories": [
+    { "id": "sp500", "label": "S&P500 全米", "funds": [
+      { "name": "eMAXIS Slim 米国株式（S&P500）",        "isin": "JP90C000GKC6", "code": "03311187", "idx": "sp500" },
+      { "name": "SBI・V・S&P500インデックス・ファンド",     "isin": "JP90C000J569", "code": "89311199", "idx": "sp500" },
+      { "name": "楽天・プラス・S&P500インデックス・ファンド", "isin": "JP90C000Q2U6", "code": "9I31223A", "idx": "sp500" },
+      { "name": "楽天・全米株式インデックス・ファンド",       "isin": "JP90C000FHD2", "code": "9I312179", "idx": "crsp" },
+      { "name": "SBI・V・全米株式インデックス・ファンド",     "isin": "JP90C000LY16", "code": "89311216", "idx": "crsp" }
+    ]},
+    { "id": "ndx", "label": "NASDAQ 100", "funds": [
+      { "name": "iFreeNEXT NASDAQ100インデックス",       "isin": "JP90C000GUN2", "code": "04317188", "idx": "ndx" },
+      { "name": "ニッセイNASDAQ100インデックスファンド",     "isin": "JP90C000PDY6", "code": "29313233", "idx": "ndx" },
+      { "name": "eMAXIS NASDAQ100インデックス",           "isin": "JP90C000L9D2", "code": "0331A211", "idx": "ndx" },
+      { "name": "たわらノーロード NASDAQ100",              "isin": "JP90C000Q7S9", "code": "4731523C", "idx": "ndx" },
+      { "name": "楽天・プラス・NASDAQ-100インデックス・ファンド", "isin": "JP90C000QF22", "code": "9I314241", "idx": "ndx" }
+    ]},
+    { "id": "n225", "label": "日経平均", "funds": [
+      { "name": "eMAXIS Slim 国内株式（日経平均）",        "isin": "JP90C000FXV1", "code": "03311182", "idx": "n225" },
+      { "name": "ニッセイ日経平均インデックスファンド",        "isin": "JP90C000E6Z0", "code": "2931316B", "idx": "n225" },
+      { "name": "たわらノーロード 日経225",                "isin": "JP90C000CMF4", "code": "4731815C", "idx": "n225" },
+      { "name": "iFree日経225インデックス",                "isin": "JP90C000DVK3", "code": "0431M169", "idx": "n225" },
+      { "name": "はじめてのNISA・日本株式インデックス（日経225）", "isin": "JP90C000PSS6", "code": "01313237", "idx": "n225" }
+    ]},
+    { "id": "topix", "label": "TOPIX", "funds": [
+      { "name": "eMAXIS Slim 国内株式（TOPIX）",          "isin": "JP90C000ENA9", "code": "03317172", "idx": "topix" },
+      { "name": "ニッセイTOPIXインデックスファンド",          "isin": "JP90C000BRT6", "code": "29312154", "idx": "topix" },
+      { "name": "たわらノーロード TOPIX",                  "isin": "JP90C000ERE2", "code": "47317173", "idx": "topix" },
+      { "name": "iFree TOPIXインデックス",                 "isin": "JP90C000DVL1", "code": "0431N169", "idx": "topix" }
+    ]},
+    { "id": "acwi", "label": "オルカン", "funds": [
+      { "name": "eMAXIS Slim 全世界株式（オール・カントリー）",  "isin": "JP90C000H1T1", "code": "0331418A", "idx": "acwi" },
+      { "name": "SBI・V・全世界株式インデックス・ファンド",      "isin": "JP90C000MWH8", "code": "89311221", "idx": "acwi" },
+      { "name": "楽天・プラス・オールカントリー株式インデックス・ファンド", "isin": "JP90C000Q2W2", "code": "9I31123A", "idx": "acwi" },
+      { "name": "はじめてのNISA・全世界株式インデックス（オール・カントリー）", "isin": "JP90C000PSN7", "code": "01312237", "idx": "acwi" },
+      { "name": "たわらノーロード 全世界株式",                "isin": "JP90C000HZE8", "code": "47312197", "idx": "acwi" }
+    ]},
+    { "id": "kokusai", "label": "MSCIコクサイ", "funds": [
+      { "name": "eMAXIS Slim 先進国株式インデックス（除く日本）", "isin": "JP90C000ENC5", "code": "03319172", "idx": "kokusai" },
+      { "name": "ニッセイ外国株式インデックスファンド",          "isin": "JP90C0009VE0", "code": "2931113C", "idx": "kokusai" },
+      { "name": "たわらノーロード 先進国株式",                "isin": "JP90C000CMK4", "code": "4731B15C", "idx": "kokusai" }
+    ]},
+    { "id": "fang", "label": "FANG 半導体", "funds": [
+      { "name": "iFreeNEXT FANG+インデックス",              "isin": "JP90C000FZD4", "code": "04311181", "idx": "fang" },
+      { "name": "ニッセイSOX指数インデックスファンド（米国半導体株）", "isin": "JP90C000PDZ3", "code": "29314233", "idx": "sox" },
+      { "name": "インデックスファンド SOX指数（米国上場半導体株式）", "isin": "JP90C000Q1Q6", "code": "02313239", "idx": "sox" },
+      { "name": "楽天・プラス・SOXインデックス・ファンド",       "isin": "JP90C000QF30", "code": "9I315241", "idx": "sox" }
+    ]},
+    { "id": "gold", "label": "ゴールド", "funds": [
+      { "name": "SBI・iシェアーズ・ゴールドファンド（為替ヘッジなし）", "isin": "JP90C000PLM4", "code": "8931A236", "idx": "gold" },
+      { "name": "三菱UFJ 純金ファンド",                     "isin": "JP90C0007G10", "code": "03311112", "idx": "gold" },
+      { "name": "たわらノーロード ゴールド",                  "isin": "JP90C000S6A7", "code": "47313259", "idx": "gold" }
+    ]}
+  ]
+}
