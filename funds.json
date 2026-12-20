@@ -9,6 +9,7 @@
     "kokusai": { "name": "MSCIコクサイ（TOK）", "ticker": "TOK",     "market": "us", "usd": true },
     "fang":    { "name": "NYSE FANG+",        "ticker": "^NYFANG", "market": "us", "usd": true },
     "sox":     { "name": "SOX指数",            "ticker": "^SOX",    "market": "us", "usd": true },
+    "schd":    { "name": "SCHD（米国配当株ETF）", "ticker": "SCHD",    "market": "us", "usd": true },
     "gold":    { "name": "金先物（USD）",       "ticker": "GC=F",    "market": "us", "usd": true },
     "n225":    { "name": "日経平均",            "ticker": "^N225",   "market": "jp", "usd": false },
     "topix":   { "name": "TOPIX（1306）",      "ticker": "1306.T",  "market": "jp", "usd": false }
@@ -53,6 +54,13 @@
       { "name": "eMAXIS Slim 先進国株式インデックス（除く日本）", "isin": "JP90C000ENC5", "code": "03319172", "idx": "kokusai" },
       { "name": "ニッセイ外国株式インデックスファンド",          "isin": "JP90C0009VE0", "code": "2931113C", "idx": "kokusai" },
       { "name": "たわらノーロード 先進国株式",                "isin": "JP90C000CMK4", "code": "4731B15C", "idx": "kokusai" }
+    ]},
+    { "id": "schd", "label": "SCHD 米国配当", "funds": [
+      { "name": "楽天・シュワブ・高配当株式・米国ファンド（四半期決算型）", "isin": "JP90C000R6N1", "code": "9I312249", "idx": "schd" },
+      { "name": "楽天・シュワブ・高配当株式・米国ファンド（資産成長型）",   "isin": "JP90C000S073", "code": "9I316257", "idx": "schd" },
+      { "name": "SBI・S・米国高配当株式ファンド（年4回決算型）",           "isin": "JP90C000REE2", "code": "8931224C", "idx": "schd" },
+      { "name": "SBI・S・米国高配当株式ファンド（年1回決算型）",           "isin": "JP90C000S5B7", "code": "89312259", "idx": "schd" },
+      { "name": "Tracers DJ USディビデンド100（米国高配当株式）年4回分配型", "isin": "JP90C000RVS6", "code": "02312255", "idx": "schd" }
     ]},
     { "id": "fang", "label": "FANG 半導体", "funds": [
       { "name": "iFreeNEXT FANG+インデックス",              "isin": "JP90C000FZD4", "code": "04311181", "idx": "fang" },
